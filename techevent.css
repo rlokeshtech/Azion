@@ -1,0 +1,248 @@
+.backvideo{
+    position: fixed;
+    width: 100%;
+    z-index: -1; 
+    top: 0;
+    background-size: cover;
+    filter: brightness(65%); 
+
+    
+  
+}
+.container3-1 h1{
+    margin: 10px 20px 10px 30px;
+    color:white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container3-1 hr{
+    width: 100px;
+    height: 3px;
+    background-color: rgb(154, 171, 190);
+    margin: 10px 0px 10px 30px;
+}
+.techevent1{
+    /* background-color: bisque; */
+    height: 600px;
+    margin: 30px;
+    color:white;
+    
+}
+.ppp1{
+    width: 70%; justify-content: center; align-items: center; margin: 0px 0px 0px 90px;
+}
+.techevent1 h2,h3{
+    /* font-size: 25px; */
+    margin: 10px;
+    color:white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+
+}
+.techevent1 p{
+    padding: 10px 50px 10px 50px;
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+    color:#white;   
+}
+.topics{
+    font-size: 20px;
+    color:#C0C0C0;
+}
+.container3-2{
+    display: flex;
+    justify-content: space-evenly; 
+     margin: 10px 100px 10px 0px; 
+}
+.ppc1 h4, h5{
+    margin: 10px;
+}
+.ppc2 h4, h5{
+    margin: 10px;
+}
+.button{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.button button{
+    width: 120px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(233, 62, 207);
+    color: white;
+    margin: 20px;
+    cursor: pointer;
+    transition: 1s ease-in-out;
+}
+.button button:hover{
+    scale: 1.1;
+    background-color: rgb(191, 22, 238);
+}
+.techevent2{
+    /* background-color: bisque; */
+    height: 600px;
+    margin: 30px;
+    
+}
+.pymp{
+  width: 70%; 
+  justify-content: center; 
+  align-items: center; 
+  margin: 20px 0px 0px 90px;
+  color:white;
+}
+.techevent2 h2,h3{
+    /* font-size: 25px; */
+    margin: 10px;
+    color:white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+
+}
+.techevent2 p{
+    padding: 10px 50px 10px 50px;
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+    color:white;
+}
+.topics{
+    font-size: 20px;
+     color: brown; 
+}
+.container4-1 p{
+    margin: 15px 30px 15px 100px;
+    color:white;
+}
+.pml{
+    margin: 15px 20px;
+    font-size: 20px;
+    color:white;
+}
+.container4-2{
+    display: flex;
+
+     justify-content: space-evenly; 
+    /* margin: 10px 250px 10px 250px; */
+}
+.pym1 h4, h5{
+    margin: 10px 0px;
+    color:white;
+}
+.pym2 h4, h5{
+    margin: 10px 0px;
+    color:white;
+}
+.button{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.button button{
+    width: 120px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(233, 62, 207);
+    color: white;
+    margin: 20px;
+    cursor: pointer;
+    transition: 1s ease-in-out;
+}
+.button button:hover{
+    scale: 1.1;
+    background-color: rgb(191, 22, 238);
+}
+.techevent3{
+    /* background-color: bisque; */
+    height: 500px;
+    margin: 30px;
+    
+}
+.qbp{
+    width: 70%; 
+    justify-content: center; 
+    align-items: center; 
+    margin: 20px 0px 0px 90px;
+    font-size: 18px;
+    color:white;
+  }
+  .techevent3 h2,h3{
+    /* font-size: 25px; */
+    margin: 15px;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+    color:white;
+}
+.qbl{
+    margin: 15px 20px;
+    font-size: 20px;
+    color: brown; 
+}
+.container5-1 p{
+    margin: 15px 30px 15px 100px;
+    color:white;
+}
+.container5-2{
+    display: flex;
+
+     justify-content: space-evenly; 
+    /* margin: 10px 250px 10px 250px; */
+}
+.qbc1 h4, h5{
+    margin: 20px 0px;
+    color:white;
+}
+.qbc2 h4, h5{
+    margin: 20px 0px;
+    color:white;
+}
+
+.techevent4{
+    /* background-color: bisque; */
+    height: 500px;
+    margin: 30px;
+    
+}
+.qbp1{
+    width: 70%; 
+    justify-content: center; 
+    align-items: center; 
+    margin: 20px 0px 0px 90px;
+    font-size: 18px;
+    color:white;
+  }
+  .techevent4 h2,h3{
+    /* font-size: 25px; */
+    margin: 15px;
+    color:white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+
+}
+.qbl1{
+    margin: 15px 20px;
+    font-size: 20px;
+    color: brown; 
+}
+.container6-1 p{
+    margin: 15px 30px 15px 100px;
+    color:white;
+}
+.container6-2{
+    display: flex;
+
+     justify-content: space-evenly; 
+    /* margin: 10px 250px 10px 250px; */
+}
+.qbc1-1 h4, h5{
+    margin: 20px 0px;
+    color:white;
+}
+.qbc2-1 h4, h5{
+    margin: 20px 0px;
+    color:white;
+}
